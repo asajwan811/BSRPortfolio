@@ -19,6 +19,7 @@ export default function Navigation() {
 
   const navItems = [
     { path: '/', label: 'About' },
+    { path: '/achievements', label: 'Achievements' },
     { path: '/poetry', label: 'Poetry Collection' },
     { path: '/contact', label: 'Contact' }
   ];

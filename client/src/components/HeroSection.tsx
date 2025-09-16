@@ -46,6 +46,10 @@ export default function HeroSection() {
     aboutSection?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const navigateToPoetry = () => {
+    window.location.href = '/poetry';
+  };
+
   return (
     <section 
       ref={heroRef}
@@ -91,7 +95,7 @@ export default function HeroSection() {
             variant="outline" 
             size="lg" 
             className="text-lg px-8 py-6 bg-background/50 backdrop-blur-sm"
-            onClick={() => console.log('View Poetry Collection clicked')}
+            onClick={navigateToPoetry}
             data-testid="button-poetry-collection"
           >
             View Poetry Collection

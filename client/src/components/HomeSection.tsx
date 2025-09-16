@@ -94,7 +94,7 @@ export default function HomeSection() {
   return (
     <section 
       ref={sectionRef}
-      className="py-20 bg-gradient-to-b from-muted/20 to-background relative z-10"
+      className="py-20 bg-gradient-to-b from-transparent via-background/80 to-background relative z-10"
       data-testid="section-home"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

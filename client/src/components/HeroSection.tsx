@@ -53,7 +53,7 @@ export default function HeroSection() {
   return (
     <section 
       ref={heroRef}
-      className="relative h-screen flex items-center justify-center overflow-hidden"
+      className="relative h-screen flex items-center justify-center overflow-hidden z-0"
       data-testid="section-hero"
     >
       {/* Background Image with Overlay */}

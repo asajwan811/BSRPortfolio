@@ -30,7 +30,7 @@ export default function PoetrySection() {
       id: 1,
       title: "Echoes of Success",
       excerpt: "In the halls of ambition where dreams take flight...",
-      category: "Professional",
+      category: "Self Written Books",
       date: "2024-01-15",
       featured: true
     },
@@ -38,7 +38,7 @@ export default function PoetrySection() {
       id: 2,
       title: "Moments of Reflection",
       excerpt: "When the world grows quiet and thoughts run deep...",
-      category: "Personal",
+      category: "Self Written Books",
       date: "2023-12-20",
       featured: false
     },
@@ -46,7 +46,7 @@ export default function PoetrySection() {
       id: 3,
       title: "Leadership's Grace",
       excerpt: "To lead is not to command but to inspire...",
-      category: "Leadership",
+      category: "Contribution",
       date: "2023-11-10",
       featured: true
     },
@@ -54,7 +54,7 @@ export default function PoetrySection() {
       id: 4,
       title: "The Journey Forward",
       excerpt: "Every step we take writes another line...",
-      category: "Motivational",
+      category: "Self Written Books",
       date: "2023-10-05",
       featured: false
     },
@@ -62,7 +62,7 @@ export default function PoetrySection() {
       id: 5,
       title: "Seasons of Change",
       excerpt: "Like autumn leaves that dance in the wind...",
-      category: "Nature",
+      category: "Contribution",
       date: "2023-09-18",
       featured: false
     },
@@ -70,13 +70,13 @@ export default function PoetrySection() {
       id: 6,
       title: "Digital Dreams",
       excerpt: "In screens of light where futures are born...",
-      category: "Technology",
+      category: "Self Written Books",
       date: "2023-08-25",
       featured: true
     }
   ];
 
-  const categories = ['All', 'Professional', 'Personal', 'Leadership', 'Motivational', 'Nature', 'Technology'];
+  const categories = ['All', 'Self Written Books', 'Contribution'];
   
   const filteredPoems = selectedCategory === 'All' 
     ? poems 
